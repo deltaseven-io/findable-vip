@@ -1,19 +1,19 @@
 {
-  "updated": "November 28, 2026",
+  "updated": "November 29, 2026",
   "d7": {
     "period": {
-      "start": "2026-08-27",
-      "end": "2026-11-25"
+      "start": "2026-08-28",
+      "end": "2026-11-26"
     },
-    "impressions": 15500,
-    "clicks": 127,
+    "impressions": 15473,
+    "clicks": 126,
     "ctr": 0.8,
     "position": 16.4,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2361,
+        "impressions": 2358,
         "clicks": 6
       },
       {
@@ -23,12 +23,12 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1762,
+        "impressions": 1760,
         "clicks": 4
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 13,
+        "impressions": 14,
         "clicks": 2
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-10-28",
-      "end": "2026-11-25"
+      "start": "2026-10-29",
+      "end": "2026-11-26"
     },
-    "impressions": 287,
+    "impressions": 293,
     "clicks": 16,
-    "ctr": 5.6,
-    "position": 20.0,
+    "ctr": 5.5,
+    "position": 20.5,
     "indexed": 46,
     "topQueries": [
       {
@@ -56,7 +56,7 @@
       },
       {
         "query": "piano lessons",
-        "impressions": 15,
+        "impressions": 16,
         "clicks": 1
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 7,
+        "impressions": 9,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-10-28",
-      "end": "2026-11-25"
+      "start": "2026-10-29",
+      "end": "2026-11-26"
     },
-    "impressions": 597,
-    "clicks": 28,
-    "ctr": 4.7,
-    "position": 18.5,
+    "impressions": 592,
+    "clicks": 27,
+    "ctr": 4.6,
+    "position": 19.3,
     "indexed": 15,
     "topQueries": [
       {
