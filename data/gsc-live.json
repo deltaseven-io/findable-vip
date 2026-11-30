@@ -1,29 +1,29 @@
 {
-  "updated": "November 29, 2026",
+  "updated": "November 30, 2026",
   "d7": {
     "period": {
-      "start": "2026-08-28",
-      "end": "2026-11-26"
+      "start": "2026-08-29",
+      "end": "2026-11-27"
     },
-    "impressions": 15473,
+    "impressions": 15151,
     "clicks": 126,
     "ctr": 0.8,
-    "position": 16.4,
+    "position": 17.0,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2358,
+        "impressions": 2196,
         "clicks": 6
       },
       {
         "query": "geometry tutor near me",
-        "impressions": 181,
+        "impressions": 182,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1760,
+        "impressions": 1668,
         "clicks": 4
       },
       {
@@ -40,23 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-10-29",
-      "end": "2026-11-26"
+      "start": "2026-10-30",
+      "end": "2026-11-27"
     },
-    "impressions": 293,
-    "clicks": 16,
-    "ctr": 5.5,
-    "position": 20.5,
+    "impressions": 295,
+    "clicks": 14,
+    "ctr": 4.7,
+    "position": 20.8,
     "indexed": 46,
     "topQueries": [
       {
-        "query": "northwest piano",
-        "impressions": 3,
-        "clicks": 1
-      },
-      {
         "query": "piano lessons",
-        "impressions": 16,
+        "impressions": 15,
         "clicks": 1
       },
       {
@@ -73,18 +68,23 @@
         "query": "best age for child to start piano lessons",
         "impressions": 2,
         "clicks": 0
+      },
+      {
+        "query": "best age to begin piano lessons",
+        "impressions": 1,
+        "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-10-29",
-      "end": "2026-11-26"
+      "start": "2026-10-30",
+      "end": "2026-11-27"
     },
-    "impressions": 592,
-    "clicks": 27,
-    "ctr": 4.6,
-    "position": 19.3,
+    "impressions": 600,
+    "clicks": 23,
+    "ctr": 3.8,
+    "position": 19.5,
     "indexed": 15,
     "topQueries": [
       {
@@ -94,7 +94,7 @@
       },
       {
         "query": "\"vendor managed inventory\"",
-        "impressions": 5,
+        "impressions": 2,
         "clicks": 0
       },
       {
