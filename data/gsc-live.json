@@ -1,19 +1,19 @@
 {
-  "updated": "November 30, 2026",
+  "updated": "December 1, 2026",
   "d7": {
     "period": {
-      "start": "2026-08-29",
-      "end": "2026-11-27"
+      "start": "2026-08-30",
+      "end": "2026-11-28"
     },
-    "impressions": 15151,
+    "impressions": 13577,
     "clicks": 126,
-    "ctr": 0.8,
-    "position": 17.0,
+    "ctr": 0.9,
+    "position": 19.0,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2196,
+        "impressions": 2193,
         "clicks": 6
       },
       {
@@ -40,18 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-10-30",
-      "end": "2026-11-27"
+      "start": "2026-10-31",
+      "end": "2026-11-28"
     },
-    "impressions": 295,
-    "clicks": 14,
-    "ctr": 4.7,
-    "position": 20.8,
+    "impressions": 304,
+    "clicks": 13,
+    "ctr": 4.3,
+    "position": 21.3,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
-        "impressions": 15,
+        "impressions": 14,
         "clicks": 1
       },
       {
@@ -65,12 +65,12 @@
         "clicks": 0
       },
       {
-        "query": "best age for child to start piano lessons",
-        "impressions": 2,
+        "query": "at what age can a child start piano lessons",
+        "impressions": 1,
         "clicks": 0
       },
       {
-        "query": "best age to begin piano lessons",
+        "query": "at what age to start piano lessons",
         "impressions": 1,
         "clicks": 0
       }
@@ -78,23 +78,18 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-10-30",
-      "end": "2026-11-27"
+      "start": "2026-10-31",
+      "end": "2026-11-28"
     },
-    "impressions": 600,
-    "clicks": 23,
-    "ctr": 3.8,
-    "position": 19.5,
+    "impressions": 612,
+    "clicks": 22,
+    "ctr": 3.6,
+    "position": 19.9,
     "indexed": 15,
     "topQueries": [
       {
         "query": "\"palmer packaging inc\" \"addison\"",
         "impressions": 1,
-        "clicks": 0
-      },
-      {
-        "query": "\"vendor managed inventory\"",
-        "impressions": 2,
         "clicks": 0
       },
       {
@@ -110,6 +105,11 @@
       {
         "query": "bubble wrap manufacturers near me",
         "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "query": "bulk plastic pallets elgin",
+        "impressions": 18,
         "clicks": 0
       }
     ]
