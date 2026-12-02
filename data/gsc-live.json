@@ -1,19 +1,19 @@
 {
-  "updated": "December 1, 2026",
+  "updated": "December 2, 2026",
   "d7": {
     "period": {
-      "start": "2026-08-30",
-      "end": "2026-11-28"
+      "start": "2026-08-31",
+      "end": "2026-11-29"
     },
-    "impressions": 13577,
-    "clicks": 126,
+    "impressions": 13534,
+    "clicks": 121,
     "ctr": 0.9,
-    "position": 19.0,
+    "position": 18.9,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2193,
+        "impressions": 2189,
         "clicks": 6
       },
       {
@@ -28,7 +28,7 @@
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 14,
+        "impressions": 15,
         "clicks": 2
       },
       {
@@ -40,18 +40,23 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-10-31",
-      "end": "2026-11-28"
+      "start": "2026-11-01",
+      "end": "2026-11-29"
     },
-    "impressions": 304,
+    "impressions": 322,
     "clicks": 13,
-    "ctr": 4.3,
-    "position": 21.3,
+    "ctr": 4.0,
+    "position": 21.4,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
         "impressions": 14,
+        "clicks": 1
+      },
+      {
+        "query": "piano teachers near me",
+        "impressions": 1,
         "clicks": 1
       },
       {
@@ -61,16 +66,11 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 9,
+        "impressions": 10,
         "clicks": 0
       },
       {
         "query": "at what age can a child start piano lessons",
-        "impressions": 1,
-        "clicks": 0
-      },
-      {
-        "query": "at what age to start piano lessons",
         "impressions": 1,
         "clicks": 0
       }
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-10-31",
-      "end": "2026-11-28"
+      "start": "2026-11-01",
+      "end": "2026-11-29"
     },
-    "impressions": 612,
+    "impressions": 631,
     "clicks": 22,
-    "ctr": 3.6,
-    "position": 19.9,
+    "ctr": 3.5,
+    "position": 20.2,
     "indexed": 15,
     "topQueries": [
       {
@@ -109,7 +109,7 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 18,
+        "impressions": 19,
         "clicks": 0
       }
     ]
