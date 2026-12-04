@@ -1,34 +1,34 @@
 {
-  "updated": "December 3, 2026",
+  "updated": "December 4, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-01",
-      "end": "2026-11-30"
+      "start": "2026-09-02",
+      "end": "2026-12-01"
     },
-    "impressions": 13304,
+    "impressions": 13375,
     "clicks": 121,
     "ctr": 0.9,
-    "position": 19.1,
+    "position": 19.4,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2133,
+        "impressions": 2132,
         "clicks": 6
       },
       {
         "query": "geometry tutor near me",
-        "impressions": 181,
+        "impressions": 182,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1611,
+        "impressions": 1619,
         "clicks": 4
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 13,
+        "impressions": 14,
         "clicks": 2
       },
       {
@@ -40,18 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-02",
-      "end": "2026-11-30"
+      "start": "2026-11-03",
+      "end": "2026-12-01"
     },
-    "impressions": 370,
+    "impressions": 399,
     "clicks": 12,
-    "ctr": 3.2,
-    "position": 22.7,
+    "ctr": 3.0,
+    "position": 23.7,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
-        "impressions": 14,
+        "impressions": 16,
         "clicks": 1
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 10,
+        "impressions": 13,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-02",
-      "end": "2026-11-30"
+      "start": "2026-11-03",
+      "end": "2026-12-01"
     },
-    "impressions": 747,
-    "clicks": 22,
-    "ctr": 2.9,
-    "position": 20.7,
+    "impressions": 768,
+    "clicks": 21,
+    "ctr": 2.7,
+    "position": 21.0,
     "indexed": 15,
     "topQueries": [
       {
@@ -99,7 +99,7 @@
       },
       {
         "query": "bubble wrap illinois",
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0
       },
       {
@@ -109,7 +109,7 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 20,
+        "impressions": 22,
         "clicks": 0
       }
     ]
