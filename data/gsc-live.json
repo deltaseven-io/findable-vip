@@ -1,29 +1,29 @@
 {
-  "updated": "December 4, 2026",
+  "updated": "December 5, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-02",
-      "end": "2026-12-01"
+      "start": "2026-09-03",
+      "end": "2026-12-02"
     },
-    "impressions": 13375,
-    "clicks": 121,
+    "impressions": 13430,
+    "clicks": 120,
     "ctr": 0.9,
-    "position": 19.4,
+    "position": 20.1,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2132,
+        "impressions": 2107,
         "clicks": 6
       },
       {
         "query": "geometry tutor near me",
-        "impressions": 182,
+        "impressions": 183,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1619,
+        "impressions": 1617,
         "clicks": 4
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-03",
-      "end": "2026-12-01"
+      "start": "2026-11-04",
+      "end": "2026-12-02"
     },
-    "impressions": 399,
-    "clicks": 12,
-    "ctr": 3.0,
-    "position": 23.7,
+    "impressions": 402,
+    "clicks": 10,
+    "ctr": 2.5,
+    "position": 24.2,
     "indexed": 46,
     "topQueries": [
       {
@@ -78,20 +78,15 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-03",
-      "end": "2026-12-01"
+      "start": "2026-11-04",
+      "end": "2026-12-02"
     },
-    "impressions": 768,
+    "impressions": 800,
     "clicks": 21,
-    "ctr": 2.7,
-    "position": 21.0,
+    "ctr": 2.6,
+    "position": 20.8,
     "indexed": 15,
     "topQueries": [
-      {
-        "query": "\"palmer packaging inc\" \"addison\"",
-        "impressions": 1,
-        "clicks": 0
-      },
       {
         "query": "bubble wrap distributors",
         "impressions": 2,
@@ -109,7 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 22,
+        "impressions": 23,
+        "clicks": 0
+      },
+      {
+        "query": "bulk plastic pallets elk grove village",
+        "impressions": 17,
         "clicks": 0
       }
     ]
