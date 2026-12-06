@@ -1,19 +1,19 @@
 {
-  "updated": "December 5, 2026",
+  "updated": "December 6, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-03",
-      "end": "2026-12-02"
+      "start": "2026-09-04",
+      "end": "2026-12-03"
     },
-    "impressions": 13430,
-    "clicks": 120,
+    "impressions": 13496,
+    "clicks": 119,
     "ctr": 0.9,
-    "position": 20.1,
+    "position": 20.6,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 2107,
+        "impressions": 2104,
         "clicks": 6
       },
       {
@@ -23,12 +23,12 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1617,
+        "impressions": 1613,
         "clicks": 4
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 14,
+        "impressions": 13,
         "clicks": 2
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-04",
-      "end": "2026-12-02"
+      "start": "2026-11-05",
+      "end": "2026-12-03"
     },
-    "impressions": 402,
-    "clicks": 10,
-    "ctr": 2.5,
-    "position": 24.2,
+    "impressions": 410,
+    "clicks": 11,
+    "ctr": 2.7,
+    "position": 24.6,
     "indexed": 46,
     "topQueries": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 13,
+        "impressions": 14,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-04",
-      "end": "2026-12-02"
+      "start": "2026-11-05",
+      "end": "2026-12-03"
     },
-    "impressions": 800,
+    "impressions": 835,
     "clicks": 21,
-    "ctr": 2.6,
-    "position": 20.8,
+    "ctr": 2.5,
+    "position": 21.0,
     "indexed": 15,
     "topQueries": [
       {
@@ -104,12 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 23,
+        "impressions": 24,
         "clicks": 0
       },
       {
         "query": "bulk plastic pallets elk grove village",
-        "impressions": 17,
+        "impressions": 18,
         "clicks": 0
       }
     ]
