@@ -1,24 +1,24 @@
 {
-  "updated": "December 8, 2026",
+  "updated": "December 9, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-06",
-      "end": "2026-12-05"
+      "start": "2026-09-07",
+      "end": "2026-12-06"
     },
-    "impressions": 13300,
+    "impressions": 13359,
     "clicks": 117,
     "ctr": 0.9,
-    "position": 22.3,
+    "position": 22.6,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1929,
+        "impressions": 1919,
         "clicks": 5
       },
       {
         "query": "geometry tutor near me",
-        "impressions": 190,
+        "impressions": 191,
         "clicks": 4
       },
       {
@@ -40,18 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-07",
-      "end": "2026-12-05"
+      "start": "2026-11-08",
+      "end": "2026-12-06"
     },
-    "impressions": 436,
+    "impressions": 455,
     "clicks": 9,
-    "ctr": 2.1,
-    "position": 25.0,
+    "ctr": 2.0,
+    "position": 24.9,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
-        "impressions": 19,
+        "impressions": 18,
         "clicks": 1
       },
       {
@@ -78,18 +78,18 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-07",
-      "end": "2026-12-05"
+      "start": "2026-11-08",
+      "end": "2026-12-06"
     },
-    "impressions": 913,
-    "clicks": 13,
-    "ctr": 1.4,
-    "position": 21.1,
+    "impressions": 929,
+    "clicks": 11,
+    "ctr": 1.2,
+    "position": 21.2,
     "indexed": 15,
     "topQueries": [
       {
         "query": "bubble wrap distributors",
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0
       },
       {
@@ -104,12 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 26,
+        "impressions": 27,
         "clicks": 0
       },
       {
         "query": "bulk plastic pallets elk grove village",
-        "impressions": 21,
+        "impressions": 23,
         "clicks": 0
       }
     ]
