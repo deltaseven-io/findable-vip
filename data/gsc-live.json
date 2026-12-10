@@ -1,29 +1,29 @@
 {
-  "updated": "December 9, 2026",
+  "updated": "December 10, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-07",
-      "end": "2026-12-06"
+      "start": "2026-09-08",
+      "end": "2026-12-07"
     },
-    "impressions": 13359,
-    "clicks": 117,
+    "impressions": 12439,
+    "clicks": 114,
     "ctr": 0.9,
-    "position": 22.6,
+    "position": 24.6,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1919,
+        "impressions": 1860,
         "clicks": 5
       },
       {
         "query": "geometry tutor near me",
-        "impressions": 191,
+        "impressions": 192,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1517,
+        "impressions": 1464,
         "clicks": 4
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-08",
-      "end": "2026-12-06"
+      "start": "2026-11-09",
+      "end": "2026-12-07"
     },
-    "impressions": 455,
+    "impressions": 462,
     "clicks": 9,
-    "ctr": 2.0,
-    "position": 24.9,
+    "ctr": 1.9,
+    "position": 24.4,
     "indexed": 46,
     "topQueries": [
       {
@@ -56,7 +56,7 @@
       },
       {
         "query": "piano teachers near me",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 1
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-08",
-      "end": "2026-12-06"
+      "start": "2026-11-09",
+      "end": "2026-12-07"
     },
-    "impressions": 929,
-    "clicks": 11,
-    "ctr": 1.2,
-    "position": 21.2,
+    "impressions": 1040,
+    "clicks": 10,
+    "ctr": 1.0,
+    "position": 19.8,
     "indexed": 15,
     "topQueries": [
       {
@@ -104,12 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 27,
+        "impressions": 28,
         "clicks": 0
       },
       {
         "query": "bulk plastic pallets elk grove village",
-        "impressions": 23,
+        "impressions": 25,
         "clicks": 0
       }
     ]
