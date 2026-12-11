@@ -1,19 +1,19 @@
 {
-  "updated": "December 10, 2026",
+  "updated": "December 11, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-08",
-      "end": "2026-12-07"
+      "start": "2026-09-09",
+      "end": "2026-12-08"
     },
-    "impressions": 12439,
-    "clicks": 114,
+    "impressions": 12538,
+    "clicks": 115,
     "ctr": 0.9,
-    "position": 24.6,
+    "position": 25.1,
     "indexed": 13,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1860,
+        "impressions": 1854,
         "clicks": 5
       },
       {
@@ -23,7 +23,7 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1464,
+        "impressions": 1462,
         "clicks": 4
       },
       {
@@ -40,10 +40,10 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-09",
-      "end": "2026-12-07"
+      "start": "2026-11-10",
+      "end": "2026-12-08"
     },
-    "impressions": 462,
+    "impressions": 471,
     "clicks": 9,
     "ctr": 1.9,
     "position": 24.4,
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 14,
+        "impressions": 16,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-09",
-      "end": "2026-12-07"
+      "start": "2026-11-10",
+      "end": "2026-12-08"
     },
-    "impressions": 1040,
-    "clicks": 10,
-    "ctr": 1.0,
-    "position": 19.8,
+    "impressions": 1050,
+    "clicks": 8,
+    "ctr": 0.8,
+    "position": 19.6,
     "indexed": 15,
     "topQueries": [
       {
@@ -104,12 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 28,
+        "impressions": 29,
         "clicks": 0
       },
       {
         "query": "bulk plastic pallets elk grove village",
-        "impressions": 25,
+        "impressions": 27,
         "clicks": 0
       }
     ]
