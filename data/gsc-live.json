@@ -1,19 +1,19 @@
 {
-  "updated": "December 11, 2026",
+  "updated": "December 12, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-09",
-      "end": "2026-12-08"
+      "start": "2026-09-10",
+      "end": "2026-12-09"
     },
-    "impressions": 12538,
-    "clicks": 115,
+    "impressions": 12544,
+    "clicks": 110,
     "ctr": 0.9,
-    "position": 25.1,
-    "indexed": 13,
+    "position": 25.7,
+    "indexed": 21,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1854,
+        "impressions": 1805,
         "clicks": 5
       },
       {
@@ -23,12 +23,12 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1462,
+        "impressions": 1459,
         "clicks": 4
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 12,
+        "impressions": 13,
         "clicks": 2
       },
       {
@@ -40,18 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-10",
-      "end": "2026-12-08"
+      "start": "2026-11-11",
+      "end": "2026-12-09"
     },
-    "impressions": 471,
-    "clicks": 9,
-    "ctr": 1.9,
-    "position": 24.4,
+    "impressions": 501,
+    "clicks": 11,
+    "ctr": 2.2,
+    "position": 23.9,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
-        "impressions": 18,
+        "impressions": 19,
         "clicks": 1
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 16,
+        "impressions": 21,
         "clicks": 0
       },
       {
@@ -78,14 +78,14 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-10",
-      "end": "2026-12-08"
+      "start": "2026-11-11",
+      "end": "2026-12-09"
     },
-    "impressions": 1050,
-    "clicks": 8,
+    "impressions": 1076,
+    "clicks": 9,
     "ctr": 0.8,
-    "position": 19.6,
-    "indexed": 15,
+    "position": 19.9,
+    "indexed": 23,
     "topQueries": [
       {
         "query": "bubble wrap distributors",
@@ -104,12 +104,12 @@
       },
       {
         "query": "bulk plastic pallets elgin",
-        "impressions": 29,
+        "impressions": 30,
         "clicks": 0
       },
       {
         "query": "bulk plastic pallets elk grove village",
-        "impressions": 27,
+        "impressions": 29,
         "clicks": 0
       }
     ]
