@@ -2,3 +2,10 @@
 *-report.pdf
 *-report.docx
 silicon-cell-507604-n5-dc8c7b9c7c75.json
+
+# private business documents — never deploy
+neil-curtis-*.docx
+page-copy.md
+reports/
+seo-aeo-playbook.md
+*.docx
