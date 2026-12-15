@@ -1,14 +1,14 @@
 {
-  "updated": "December 14, 2026",
+  "updated": "December 15, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-12",
-      "end": "2026-12-11"
+      "start": "2026-09-13",
+      "end": "2026-12-12"
     },
-    "impressions": 12316,
+    "impressions": 12331,
     "clicks": 112,
     "ctr": 0.9,
-    "position": 27.3,
+    "position": 27.8,
     "indexed": 21,
     "topQueries": [
       {
@@ -23,7 +23,7 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1362,
+        "impressions": 1361,
         "clicks": 4
       },
       {
@@ -40,10 +40,10 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-13",
-      "end": "2026-12-11"
+      "start": "2026-11-14",
+      "end": "2026-12-12"
     },
-    "impressions": 534,
+    "impressions": 542,
     "clicks": 12,
     "ctr": 2.2,
     "position": 23.2,
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-13",
-      "end": "2026-12-11"
+      "start": "2026-11-14",
+      "end": "2026-12-12"
     },
-    "impressions": 1129,
-    "clicks": 6,
-    "ctr": 0.5,
-    "position": 19.9,
+    "impressions": 1175,
+    "clicks": 5,
+    "ctr": 0.4,
+    "position": 20.7,
     "indexed": 23,
     "topQueries": [
       {
@@ -94,7 +94,7 @@
       },
       {
         "query": "bubble wrap illinois",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0
       },
       {
@@ -103,13 +103,13 @@
         "clicks": 0
       },
       {
-        "query": "bulk plastic pallets elgin",
-        "impressions": 30,
+        "query": "bubble wrap near me",
+        "impressions": 1,
         "clicks": 0
       },
       {
-        "query": "bulk plastic pallets elk grove village",
-        "impressions": 31,
+        "query": "bubble wrap supplier",
+        "impressions": 1,
         "clicks": 0
       }
     ]
