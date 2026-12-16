@@ -1,19 +1,19 @@
 {
-  "updated": "December 15, 2026",
+  "updated": "December 16, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-13",
-      "end": "2026-12-12"
+      "start": "2026-09-14",
+      "end": "2026-12-13"
     },
-    "impressions": 12331,
-    "clicks": 112,
+    "impressions": 12411,
+    "clicks": 111,
     "ctr": 0.9,
-    "position": 27.8,
+    "position": 28.0,
     "indexed": 21,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1621,
+        "impressions": 1616,
         "clicks": 5
       },
       {
@@ -23,8 +23,8 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1361,
-        "clicks": 4
+        "impressions": 1357,
+        "clicks": 3
       },
       {
         "query": "connect 4 2 player",
@@ -40,18 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-14",
-      "end": "2026-12-12"
+      "start": "2026-11-15",
+      "end": "2026-12-13"
     },
-    "impressions": 542,
+    "impressions": 560,
     "clicks": 12,
-    "ctr": 2.2,
-    "position": 23.2,
+    "ctr": 2.1,
+    "position": 23.5,
     "indexed": 46,
     "topQueries": [
       {
         "query": "piano lessons",
-        "impressions": 19,
+        "impressions": 16,
         "clicks": 1
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 21,
+        "impressions": 24,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-14",
-      "end": "2026-12-12"
+      "start": "2026-11-15",
+      "end": "2026-12-13"
     },
-    "impressions": 1175,
+    "impressions": 1259,
     "clicks": 5,
     "ctr": 0.4,
-    "position": 20.7,
+    "position": 23.4,
     "indexed": 23,
     "topQueries": [
       {
@@ -109,7 +109,7 @@
       },
       {
         "query": "bubble wrap supplier",
-        "impressions": 1,
+        "impressions": 3,
         "clicks": 0
       }
     ]
