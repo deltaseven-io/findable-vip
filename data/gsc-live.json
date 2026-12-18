@@ -1,19 +1,19 @@
 {
-  "updated": "December 17, 2026",
+  "updated": "December 18, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-15",
-      "end": "2026-12-14"
+      "start": "2026-09-16",
+      "end": "2026-12-15"
     },
-    "impressions": 12483,
+    "impressions": 12512,
     "clicks": 110,
     "ctr": 0.9,
-    "position": 28.2,
+    "position": 29.1,
     "indexed": 21,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1611,
+        "impressions": 1550,
         "clicks": 5
       },
       {
@@ -23,7 +23,7 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1350,
+        "impressions": 1302,
         "clicks": 3
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-16",
-      "end": "2026-12-14"
+      "start": "2026-11-17",
+      "end": "2026-12-15"
     },
-    "impressions": 564,
-    "clicks": 12,
-    "ctr": 2.1,
-    "position": 23.2,
+    "impressions": 593,
+    "clicks": 14,
+    "ctr": 2.4,
+    "position": 22.0,
     "indexed": 46,
     "topQueries": [
       {
@@ -71,35 +71,30 @@
       },
       {
         "query": "age to start piano lessons",
-        "impressions": 28,
+        "impressions": 29,
         "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-16",
-      "end": "2026-12-14"
+      "start": "2026-11-17",
+      "end": "2026-12-15"
     },
-    "impressions": 1372,
-    "clicks": 6,
-    "ctr": 0.4,
-    "position": 24.4,
+    "impressions": 1391,
+    "clicks": 4,
+    "ctr": 0.3,
+    "position": 25.2,
     "indexed": 23,
     "topQueries": [
       {
         "query": "bubble wrap distributors",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0
       },
       {
         "query": "bubble wrap illinois",
         "impressions": 5,
-        "clicks": 0
-      },
-      {
-        "query": "bubble wrap manufacturers near me",
-        "impressions": 1,
         "clicks": 0
       },
       {
@@ -109,6 +104,11 @@
       },
       {
         "query": "bubble wrap supplier",
+        "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "query": "bulk pallet supplier chicago",
         "impressions": 3,
         "clicks": 0
       }
