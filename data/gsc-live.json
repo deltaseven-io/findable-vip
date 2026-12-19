@@ -1,19 +1,19 @@
 {
-  "updated": "December 18, 2026",
+  "updated": "December 19, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-16",
-      "end": "2026-12-15"
+      "start": "2026-09-17",
+      "end": "2026-12-16"
     },
-    "impressions": 12512,
-    "clicks": 110,
+    "impressions": 12667,
+    "clicks": 111,
     "ctr": 0.9,
-    "position": 29.1,
+    "position": 29.9,
     "indexed": 21,
     "topQueries": [
       {
         "query": "math tutor",
-        "impressions": 1550,
+        "impressions": 1509,
         "clicks": 5
       },
       {
@@ -23,12 +23,12 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1302,
+        "impressions": 1307,
         "clicks": 3
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 14,
+        "impressions": 15,
         "clicks": 2
       },
       {
@@ -40,23 +40,18 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-17",
-      "end": "2026-12-15"
+      "start": "2026-11-18",
+      "end": "2026-12-16"
     },
-    "impressions": 593,
+    "impressions": 653,
     "clicks": 14,
-    "ctr": 2.4,
-    "position": 22.0,
+    "ctr": 2.1,
+    "position": 23.0,
     "indexed": 46,
     "topQueries": [
       {
         "query": "northwest piano",
         "impressions": 5,
-        "clicks": 1
-      },
-      {
-        "query": "piano lessons",
-        "impressions": 17,
         "clicks": 1
       },
       {
@@ -66,30 +61,40 @@
       },
       {
         "query": "age for piano lessons",
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "query": "age to learn piano",
         "impressions": 1,
         "clicks": 0
       },
       {
-        "query": "age to start piano lessons",
-        "impressions": 29,
+        "query": "age to start piano",
+        "impressions": 1,
         "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-17",
-      "end": "2026-12-15"
+      "start": "2026-11-18",
+      "end": "2026-12-16"
     },
-    "impressions": 1391,
-    "clicks": 4,
-    "ctr": 0.3,
-    "position": 25.2,
+    "impressions": 1449,
+    "clicks": 3,
+    "ctr": 0.2,
+    "position": 26.0,
     "indexed": 23,
     "topQueries": [
       {
         "query": "bubble wrap distributors",
         "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "query": "bubble wrap factory",
+        "impressions": 1,
         "clicks": 0
       },
       {
@@ -105,11 +110,6 @@
       {
         "query": "bubble wrap supplier",
         "impressions": 4,
-        "clicks": 0
-      },
-      {
-        "query": "bulk pallet supplier chicago",
-        "impressions": 3,
         "clicks": 0
       }
     ]
