@@ -1,52 +1,52 @@
 {
-  "updated": "December 19, 2026",
+  "updated": "December 20, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-17",
-      "end": "2026-12-16"
+      "start": "2026-09-18",
+      "end": "2026-12-17"
     },
-    "impressions": 12667,
-    "clicks": 111,
-    "ctr": 0.9,
-    "position": 29.9,
+    "impressions": 12925,
+    "clicks": 109,
+    "ctr": 0.8,
+    "position": 30.8,
     "indexed": 21,
     "topQueries": [
       {
-        "query": "math tutor",
-        "impressions": 1509,
-        "clicks": 5
+        "query": "geometry tutor near me",
+        "impressions": 198,
+        "clicks": 4
       },
       {
-        "query": "geometry tutor near me",
-        "impressions": 195,
+        "query": "math tutor",
+        "impressions": 1501,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1307,
+        "impressions": 1303,
         "clicks": 3
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 15,
+        "impressions": 16,
         "clicks": 2
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-18",
-      "end": "2026-12-16"
+      "start": "2026-11-19",
+      "end": "2026-12-17"
     },
-    "impressions": 653,
+    "impressions": 666,
     "clicks": 14,
     "ctr": 2.1,
-    "position": 23.0,
+    "position": 22.9,
     "indexed": 46,
     "topQueries": [
       {
@@ -60,6 +60,11 @@
         "clicks": 1
       },
       {
+        "query": "adult piano lessons near me",
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
         "query": "age for piano lessons",
         "impressions": 2,
         "clicks": 0
@@ -68,23 +73,18 @@
         "query": "age to learn piano",
         "impressions": 1,
         "clicks": 0
-      },
-      {
-        "query": "age to start piano",
-        "impressions": 1,
-        "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-18",
-      "end": "2026-12-16"
+      "start": "2026-11-19",
+      "end": "2026-12-17"
     },
-    "impressions": 1449,
+    "impressions": 1516,
     "clicks": 3,
     "ctr": 0.2,
-    "position": 26.0,
+    "position": 27.1,
     "indexed": 23,
     "topQueries": [
       {
