@@ -1,29 +1,29 @@
 {
-  "updated": "December 20, 2026",
+  "updated": "December 21, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-18",
-      "end": "2026-12-17"
+      "start": "2026-09-19",
+      "end": "2026-12-18"
     },
-    "impressions": 12925,
+    "impressions": 12786,
     "clicks": 109,
-    "ctr": 0.8,
-    "position": 30.8,
+    "ctr": 0.9,
+    "position": 32.2,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
-        "impressions": 198,
+        "impressions": 213,
         "clicks": 4
       },
       {
         "query": "math tutor",
-        "impressions": 1501,
+        "impressions": 1349,
         "clicks": 4
       },
       {
         "query": "math tutor near me",
-        "impressions": 1303,
+        "impressions": 1208,
         "clicks": 3
       },
       {
@@ -40,13 +40,13 @@
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-19",
-      "end": "2026-12-17"
+      "start": "2026-11-20",
+      "end": "2026-12-18"
     },
-    "impressions": 666,
-    "clicks": 14,
-    "ctr": 2.1,
-    "position": 22.9,
+    "impressions": 690,
+    "clicks": 15,
+    "ctr": 2.2,
+    "position": 22.2,
     "indexed": 46,
     "topQueries": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "query": "age for piano lessons",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0
       },
       {
@@ -78,13 +78,13 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-19",
-      "end": "2026-12-17"
+      "start": "2026-11-20",
+      "end": "2026-12-18"
     },
-    "impressions": 1516,
+    "impressions": 1588,
     "clicks": 3,
     "ctr": 0.2,
-    "position": 27.1,
+    "position": 27.7,
     "indexed": 23,
     "topQueries": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "query": "bubble wrap near me",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0
       },
       {
