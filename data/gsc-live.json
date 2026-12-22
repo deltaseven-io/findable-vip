@@ -1,24 +1,24 @@
 {
-  "updated": "December 21, 2026",
+  "updated": "December 22, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-19",
-      "end": "2026-12-18"
+      "start": "2026-09-20",
+      "end": "2026-12-19"
     },
-    "impressions": 12786,
-    "clicks": 109,
+    "impressions": 13031,
+    "clicks": 111,
     "ctr": 0.9,
-    "position": 32.2,
+    "position": 32.8,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
-        "impressions": 213,
+        "impressions": 214,
         "clicks": 4
       },
       {
         "query": "math tutor",
-        "impressions": 1349,
+        "impressions": 1347,
         "clicks": 4
       },
       {
@@ -33,20 +33,20 @@
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-20",
-      "end": "2026-12-18"
+      "start": "2026-11-21",
+      "end": "2026-12-19"
     },
-    "impressions": 690,
-    "clicks": 15,
-    "ctr": 2.2,
-    "position": 22.2,
+    "impressions": 720,
+    "clicks": 17,
+    "ctr": 2.4,
+    "position": 21.6,
     "indexed": 46,
     "topQueries": [
       {
@@ -60,6 +60,11 @@
         "clicks": 1
       },
       {
+        "query": "what age to start piano",
+        "impressions": 4,
+        "clicks": 1
+      },
+      {
         "query": "adult piano lessons near me",
         "impressions": 1,
         "clicks": 0
@@ -68,25 +73,25 @@
         "query": "age for piano lessons",
         "impressions": 3,
         "clicks": 0
-      },
-      {
-        "query": "age to learn piano",
-        "impressions": 1,
-        "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-20",
-      "end": "2026-12-18"
+      "start": "2026-11-21",
+      "end": "2026-12-19"
     },
-    "impressions": 1588,
+    "impressions": 1651,
     "clicks": 3,
     "ctr": 0.2,
-    "position": 27.7,
+    "position": 28.7,
     "indexed": 23,
     "topQueries": [
+      {
+        "query": "blown pallet wrap",
+        "impressions": 1,
+        "clicks": 0
+      },
       {
         "query": "bubble wrap distributors",
         "impressions": 3,
@@ -99,17 +104,12 @@
       },
       {
         "query": "bubble wrap illinois",
-        "impressions": 5,
+        "impressions": 7,
         "clicks": 0
       },
       {
         "query": "bubble wrap near me",
         "impressions": 2,
-        "clicks": 0
-      },
-      {
-        "query": "bubble wrap supplier",
-        "impressions": 4,
         "clicks": 0
       }
     ]
