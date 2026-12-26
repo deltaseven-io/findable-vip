@@ -1,14 +1,14 @@
 {
-  "updated": "December 25, 2026",
+  "updated": "December 26, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-23",
-      "end": "2026-12-22"
+      "start": "2026-09-24",
+      "end": "2026-12-23"
     },
-    "impressions": 13641,
-    "clicks": 106,
+    "impressions": 13763,
+    "clicks": 104,
     "ctr": 0.8,
-    "position": 35.1,
+    "position": 36.0,
     "indexed": 21,
     "topQueries": [
       {
@@ -18,35 +18,35 @@
       },
       {
         "query": "math tutor",
-        "impressions": 1286,
-        "clicks": 4
+        "impressions": 1223,
+        "clicks": 3
       },
       {
         "query": "math tutor near me",
-        "impressions": 1159,
+        "impressions": 1122,
         "clicks": 3
       },
       {
         "query": "connect 4 2 player",
-        "impressions": 15,
+        "impressions": 16,
         "clicks": 2
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 11,
+        "impressions": 15,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-24",
-      "end": "2026-12-22"
+      "start": "2026-11-25",
+      "end": "2026-12-23"
     },
-    "impressions": 813,
+    "impressions": 841,
     "clicks": 20,
-    "ctr": 2.5,
-    "position": 20.3,
+    "ctr": 2.4,
+    "position": 19.8,
     "indexed": 46,
     "topQueries": [
       {
@@ -56,7 +56,7 @@
       },
       {
         "query": "piano teachers near me",
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 1
       },
       {
@@ -78,19 +78,24 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-24",
-      "end": "2026-12-22"
+      "start": "2026-11-25",
+      "end": "2026-12-23"
     },
-    "impressions": 1957,
-    "clicks": 5,
+    "impressions": 2032,
+    "clicks": 7,
     "ctr": 0.3,
-    "position": 29.4,
+    "position": 29.5,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 236,
+        "impressions": 231,
         "clicks": 1
+      },
+      {
+        "query": "301 arthur ct bensenville il 60106",
+        "impressions": 2,
+        "clicks": 0
       },
       {
         "query": "blown pallet wrap",
@@ -105,11 +110,6 @@
       {
         "query": "bubble wrap factory",
         "impressions": 1,
-        "clicks": 0
-      },
-      {
-        "query": "bubble wrap illinois",
-        "impressions": 7,
         "clicks": 0
       }
     ]
