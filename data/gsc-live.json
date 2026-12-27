@@ -1,29 +1,29 @@
 {
-  "updated": "December 26, 2026",
+  "updated": "December 27, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-24",
-      "end": "2026-12-23"
+      "start": "2026-09-25",
+      "end": "2026-12-24"
     },
-    "impressions": 13763,
-    "clicks": 104,
-    "ctr": 0.8,
-    "position": 36.0,
+    "impressions": 14028,
+    "clicks": 103,
+    "ctr": 0.7,
+    "position": 36.6,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
-        "impressions": 215,
+        "impressions": 216,
         "clicks": 4
       },
       {
         "query": "math tutor",
-        "impressions": 1223,
+        "impressions": 1218,
         "clicks": 3
       },
       {
         "query": "math tutor near me",
-        "impressions": 1122,
+        "impressions": 1120,
         "clicks": 3
       },
       {
@@ -33,20 +33,20 @@
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 15,
+        "impressions": 19,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-25",
-      "end": "2026-12-23"
+      "start": "2026-11-26",
+      "end": "2026-12-24"
     },
-    "impressions": 841,
+    "impressions": 854,
     "clicks": 20,
-    "ctr": 2.4,
-    "position": 19.8,
+    "ctr": 2.3,
+    "position": 20.7,
     "indexed": 46,
     "topQueries": [
       {
@@ -71,25 +71,25 @@
       },
       {
         "query": "age for piano lessons",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-25",
-      "end": "2026-12-23"
+      "start": "2026-11-26",
+      "end": "2026-12-24"
     },
-    "impressions": 2032,
+    "impressions": 2102,
     "clicks": 7,
     "ctr": 0.3,
-    "position": 29.5,
+    "position": 30.0,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 231,
+        "impressions": 227,
         "clicks": 1
       },
       {
