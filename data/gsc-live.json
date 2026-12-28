@@ -1,29 +1,24 @@
 {
-  "updated": "December 27, 2026",
+  "updated": "December 28, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-25",
-      "end": "2026-12-24"
+      "start": "2026-09-26",
+      "end": "2026-12-25"
     },
-    "impressions": 14028,
-    "clicks": 103,
+    "impressions": 13892,
+    "clicks": 101,
     "ctr": 0.7,
-    "position": 36.6,
+    "position": 38.5,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
-        "impressions": 216,
+        "impressions": 222,
         "clicks": 4
       },
       {
-        "query": "math tutor",
-        "impressions": 1218,
-        "clicks": 3
-      },
-      {
         "query": "math tutor near me",
-        "impressions": 1120,
+        "impressions": 1011,
         "clicks": 3
       },
       {
@@ -32,21 +27,26 @@
         "clicks": 2
       },
       {
+        "query": "math tutor",
+        "impressions": 1026,
+        "clicks": 2
+      },
+      {
         "query": "1st grade math tutor near me",
-        "impressions": 19,
+        "impressions": 23,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-26",
-      "end": "2026-12-24"
+      "start": "2026-11-27",
+      "end": "2026-12-25"
     },
-    "impressions": 854,
+    "impressions": 861,
     "clicks": 20,
     "ctr": 2.3,
-    "position": 20.7,
+    "position": 21.1,
     "indexed": 46,
     "topQueries": [
       {
@@ -78,18 +78,18 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-26",
-      "end": "2026-12-24"
+      "start": "2026-11-27",
+      "end": "2026-12-25"
     },
-    "impressions": 2102,
-    "clicks": 7,
-    "ctr": 0.3,
-    "position": 30.0,
+    "impressions": 2173,
+    "clicks": 8,
+    "ctr": 0.4,
+    "position": 30.5,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 227,
+        "impressions": 228,
         "clicks": 1
       },
       {
