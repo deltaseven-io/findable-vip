@@ -1,19 +1,19 @@
 {
-  "updated": "December 28, 2026",
+  "updated": "December 29, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-26",
-      "end": "2026-12-25"
+      "start": "2026-09-27",
+      "end": "2026-12-26"
     },
-    "impressions": 13892,
+    "impressions": 14181,
     "clicks": 101,
     "ctr": 0.7,
-    "position": 38.5,
+    "position": 39.1,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
-        "impressions": 222,
+        "impressions": 223,
         "clicks": 4
       },
       {
@@ -28,25 +28,25 @@
       },
       {
         "query": "math tutor",
-        "impressions": 1026,
+        "impressions": 1023,
         "clicks": 2
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 23,
+        "impressions": 27,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-27",
-      "end": "2026-12-25"
+      "start": "2026-11-28",
+      "end": "2026-12-26"
     },
-    "impressions": 861,
-    "clicks": 20,
-    "ctr": 2.3,
-    "position": 21.1,
+    "impressions": 890,
+    "clicks": 22,
+    "ctr": 2.5,
+    "position": 22.0,
     "indexed": 46,
     "topQueries": [
       {
@@ -61,7 +61,7 @@
       },
       {
         "query": "what age to start piano",
-        "impressions": 5,
+        "impressions": 4,
         "clicks": 1
       },
       {
@@ -78,18 +78,18 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-27",
-      "end": "2026-12-25"
+      "start": "2026-11-28",
+      "end": "2026-12-26"
     },
-    "impressions": 2173,
+    "impressions": 2245,
     "clicks": 8,
     "ctr": 0.4,
-    "position": 30.5,
+    "position": 30.8,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 228,
+        "impressions": 226,
         "clicks": 1
       },
       {
