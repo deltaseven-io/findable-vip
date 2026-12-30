@@ -1,14 +1,14 @@
 {
-  "updated": "December 29, 2026",
+  "updated": "December 30, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-27",
-      "end": "2026-12-26"
+      "start": "2026-09-28",
+      "end": "2026-12-27"
     },
-    "impressions": 14181,
-    "clicks": 101,
+    "impressions": 14505,
+    "clicks": 100,
     "ctr": 0.7,
-    "position": 39.1,
+    "position": 39.5,
     "indexed": 21,
     "topQueries": [
       {
@@ -18,7 +18,7 @@
       },
       {
         "query": "math tutor near me",
-        "impressions": 1011,
+        "impressions": 1010,
         "clicks": 3
       },
       {
@@ -28,30 +28,30 @@
       },
       {
         "query": "math tutor",
-        "impressions": 1023,
+        "impressions": 1019,
         "clicks": 2
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 27,
+        "impressions": 30,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-28",
-      "end": "2026-12-26"
+      "start": "2026-11-29",
+      "end": "2026-12-27"
     },
-    "impressions": 890,
+    "impressions": 899,
     "clicks": 22,
-    "ctr": 2.5,
-    "position": 22.0,
+    "ctr": 2.4,
+    "position": 22.4,
     "indexed": 46,
     "topQueries": [
       {
         "query": "northwest piano",
-        "impressions": 5,
+        "impressions": 2,
         "clicks": 1
       },
       {
@@ -78,18 +78,18 @@
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-28",
-      "end": "2026-12-26"
+      "start": "2026-11-29",
+      "end": "2026-12-27"
     },
-    "impressions": 2245,
+    "impressions": 2317,
     "clicks": 8,
-    "ctr": 0.4,
-    "position": 30.8,
+    "ctr": 0.3,
+    "position": 31.4,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 226,
+        "impressions": 227,
         "clicks": 1
       },
       {
@@ -99,7 +99,7 @@
       },
       {
         "query": "blown pallet wrap",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0
       },
       {
