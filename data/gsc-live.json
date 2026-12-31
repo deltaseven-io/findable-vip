@@ -1,24 +1,24 @@
 {
-  "updated": "December 30, 2026",
+  "updated": "December 31, 2026",
   "d7": {
     "period": {
-      "start": "2026-09-28",
-      "end": "2026-12-27"
+      "start": "2026-09-29",
+      "end": "2026-12-28"
     },
-    "impressions": 14505,
-    "clicks": 100,
+    "impressions": 14510,
+    "clicks": 97,
     "ctr": 0.7,
-    "position": 39.5,
+    "position": 40.7,
     "indexed": 21,
     "topQueries": [
       {
         "query": "geometry tutor near me",
         "impressions": 223,
-        "clicks": 4
+        "clicks": 3
       },
       {
         "query": "math tutor near me",
-        "impressions": 1010,
+        "impressions": 962,
         "clicks": 3
       },
       {
@@ -28,35 +28,30 @@
       },
       {
         "query": "math tutor",
-        "impressions": 1019,
+        "impressions": 940,
         "clicks": 2
       },
       {
         "query": "1st grade math tutor near me",
-        "impressions": 30,
+        "impressions": 31,
         "clicks": 1
       }
     ]
   },
   "nwpiano": {
     "period": {
-      "start": "2026-11-29",
-      "end": "2026-12-27"
+      "start": "2026-11-30",
+      "end": "2026-12-28"
     },
-    "impressions": 899,
-    "clicks": 22,
+    "impressions": 889,
+    "clicks": 21,
     "ctr": 2.4,
-    "position": 22.4,
+    "position": 22.5,
     "indexed": 46,
     "topQueries": [
       {
         "query": "northwest piano",
         "impressions": 2,
-        "clicks": 1
-      },
-      {
-        "query": "piano teachers near me",
-        "impressions": 4,
         "clicks": 1
       },
       {
@@ -73,23 +68,28 @@
         "query": "age for piano lessons",
         "impressions": 4,
         "clicks": 0
+      },
+      {
+        "query": "age start piano lessons",
+        "impressions": 1,
+        "clicks": 0
       }
     ]
   },
   "ncpalmerpack": {
     "period": {
-      "start": "2026-11-29",
-      "end": "2026-12-27"
+      "start": "2026-11-30",
+      "end": "2026-12-28"
     },
-    "impressions": 2317,
+    "impressions": 2461,
     "clicks": 8,
     "ctr": 0.3,
-    "position": 31.4,
+    "position": 31.2,
     "indexed": 23,
     "topQueries": [
       {
         "query": "palmer packaging",
-        "impressions": 227,
+        "impressions": 232,
         "clicks": 1
       },
       {
